@@ -11,6 +11,7 @@
         "ping": "https://git.teragame.su/tera/ping/raw/master/module.json"
     },
     "servers": [
+        "https://cdn.jsdelivr.net/gh/ballzyxx/ping-remover-legacy@main/",
         "https://raw.githubusercontent.com/ballzyxx/ping-remover-legacy/main/"
     ],
     "conflicts": [
