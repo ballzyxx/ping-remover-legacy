@@ -1,0 +1,26 @@
+{
+    "name": "ping-remover-legacy",
+    "version": "1.0.0",
+    "author": "ballzyxx",
+    "description": "Ping-Remover (patch 100) with Arcane Pulse stage-timer guards",
+    "options": {
+        "guiName": "Ping-Remover (patch 100)"
+    },
+    "dependencies": {
+        "library": "https://raw.githubusercontent.com/tera-private-toolbox/library/master/module.json",
+        "ping": "https://git.teragame.su/tera/ping/raw/master/module.json"
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/ballzyxx/ping-remover-legacy/main/"
+    ],
+    "conflicts": [
+        "ping-remover-agaia",
+        "ping-remover",
+        "skill-prediction",
+        "ngsp",
+        "ngsp_100",
+        "ngsp_92"
+    ],
+    "disableAutoUpdate": false,
+    "drmKey": "LEGACY"
+}
