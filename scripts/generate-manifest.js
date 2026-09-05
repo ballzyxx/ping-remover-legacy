@@ -8,11 +8,21 @@ const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'manifest.json');
 
 const SKIP_DIR = new Set(['.git', 'logs', 'scripts']);
-const SKIP_FILE = new Set(['module.config.json', '.gitignore', '.gitattributes']);
+const SKIP_FILE = new Set([
+    'module.config.json',
+    '.gitignore',
+    '.gitattributes',
+    'manifest.json',
+]);
 const NO_OVERWRITE = new Set(['config.json', 'skills.json']);
 
 function sha256(filePath) {
     const raw = fs.readFileSync(filePath);
+    // UTF-16 / binary skill dumps: hash the exact bytes GitHub raw serves.
+    if (raw.includes(0)) {
+        return crypto.createHash('sha256').update(raw).digest('hex');
+    }
+    // UTF-8 text: GitHub raw + gitattributes serve LF.
     const normalized = Buffer.from(raw.toString('utf8').replace(/\r\n/g, '\n').replace(/\r/g, '\n'), 'utf8');
     return crypto.createHash('sha256').update(normalized).digest('hex');
 }
