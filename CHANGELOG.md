@@ -1,5 +1,13 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.2 (2026-12-03)
+
+### Fixed
+- **Valkyrie Runeburst** — the skill data played it at speed 1.4, but this server runs it at 1.0, so the next skill showed up to ~340 ms before the server would take it. New plain-JS plugin `libs/custom_plugins/valkyrie_runeburst.js` stretches Runeburst's time values (cancel times, length, hit times, cooldown and buff delays) by 1.4 and sets its speed to 1.0, only for data that still has 1.4. All 84 Runeburst entries now match the server for Castanic and Elin.
+
+### Checked
+- Every class and race's cancel times compared with the server's `UserSkillData`. Apart from Evasion (1.0.1) and Runeburst, they match. The server file has older copies of Cyclone XI and Savage Strike inside XML comments; the live ones match the mod.
+
 ## 1.0.1 (2026-12-03)
 
 ### Fixed
