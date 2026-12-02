@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "476927a38e0d8a6b0c0c251e8ac9f90f7ece564d9c9e516d81ebced916be4e8a",
+        "CHANGELOG.md": "ff8fe96db29355526f04a08918345ad7d7bca5da397e012a0dd84f1025da4c36",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -20,6 +20,7 @@
         "libs/classes/settings.js": "81d2bd4ba8538884232865aafa060bca26f5c438e68f095f166c5c5bf7a2bb83",
         "libs/classes/skills.js": "72a0664468efe909940460e55431735fde28412e3af470074e57d778c00d2b8c",
         "libs/classes/utils.js": "e23cdf7629ff0b11074000b48dd0fef7296acb6f691e31220a4a77f8f48473bb",
+        "libs/custom_plugins/valkyrie_evasion.js": "99c7ca1716efe34d9b13db6f4a58a1c944d179e220f0e826956aaebf1fda60d2",
         "libs/enums/classes.js": "fe756abe87be2aa27fc88f81adbe600c02ca146c5a65e04499a5ae2202ae4ce0",
         "libs/enums/hooks.js": "9635e5879b094e8672cba4f18c10f601ea2e050d5c98ed389b6e6db74e0f95e0",
         "libs/plugins/abnormality.js": "adac83a8446a4ee979a60040f9e499e96d6112e70a1188be190a4086c2df82ca",
@@ -38,7 +39,7 @@
         "libs/plugins/projectiles.js": "058cd49629b11deeb134d4a4fffaa9cf11114efde43c6fc9e608d76516bafc68",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "0f1d893520d6bf2186907a5e35538958d6640bf2e1aa5ecb32ebe0339fa18fb7",
+        "module.json": "642039c58e5774c7b491ba04c835d37b527adb5bfe9f381470a56ba7412c831b",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"
