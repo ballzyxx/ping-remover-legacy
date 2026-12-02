@@ -1,5 +1,10 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.3 (2026-12-03)
+
+### Changed
+- **Update servers** — GitHub raw is now first and jsDelivr is the backup. jsDelivr's `@main` copy kept serving the 1.0.1 `manifest.json` next to the 1.0.2 files, even after cache purges, so Toolbox refused `module.json` and `CHANGELOG.md` ("Downloaded file doesn't match hash"). Toolbox only moves to the next server when the manifest itself can't be downloaded, so the first server has to be the one that is always current.
+
 ## 1.0.2 (2026-12-03)
 
 ### Fixed

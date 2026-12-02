@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "a08479fd58245134a6764ec9ec192ca59f4f9b1fdd7779f5accac2ce7a81e42e",
+        "CHANGELOG.md": "f6142307a4c8f1ebae8ce613f03fe1751609968d7e7a1ec89972ceb8976d11d1",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -40,7 +40,7 @@
         "libs/plugins/projectiles.js": "058cd49629b11deeb134d4a4fffaa9cf11114efde43c6fc9e608d76516bafc68",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "76671ad765072203b363af2f4828f089b333c9cb5854caafb8ea7d4c523d8ade",
+        "module.json": "8f66ed5aa674bc8ce3e66c7d20d379eb7a1261ea109af88005e49e049d368980",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"
