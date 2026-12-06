@@ -1,5 +1,41 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.6 (2026-12-06)
+
+(1.0.5 was published and then reverted, so it is skipped.)
+
+### Fixed
+- **Skill data synced with the server for every class**: new plain-JS plugin `libs/custom_plugins/server_skill_sync.js`. All 99 race/class types were compared with the server's `UserSkillData`, and the plugin sets three things to the server's values:
+  - **Attack speed**: some skill versions don't use attack speed on the server (`ignoreAttackSpeed="true"`), but the mod sped them up with attack speed, so the mod showed the next skill before the server took it. This now applies to:
+    - Valkyrie: Runeburst's sub-20 versions and Dark Herald 21-01-20 / 21-51-20.
+    - Sorcerer: Ice Lances 35-01-16 / 35-01-20.
+    - Brawler: Flying Kick, Jackhammer, Piledriver.
+    - Gunner: Replenishment, Rolling Reload, Modular Weapon System.
+    - Ninja: Bladestorm, Boomerang Shuriken, Death Blossom, Smoke Bomb.
+    - Berserker: Axe Block.
+    - 247 entries over all races.
+  - **Walk-out time**: on skills slower than speed 1, the mod's data kept the raw walk-out time instead of dividing it by the skill's speed like every other time value. So you could walk out before the server allowed it, for example Blade Draw at 1.8 s instead of 3.0 s, and Stunning Backhand at 1.6 s instead of 2.13 s. This affected:
+    - Warrior: Blade Draw.
+    - Lancer: Wallop, Super Leap.
+    - Slayer: Stunning Backhand, Punishing Blow, Savage Strike.
+    - Berserker: Lethal Strike.
+    - Priest: Divine Radiance.
+    - Gunner: Balder's Vengeance, Rolling Reload.
+    - Brawler: Rhythmic Blows, Quick Dash.
+    - Reaper: Shadow Step.
+    - Ninja: Shadow Jump.
+    - 803 entries.
+  - **MP cost**: Mystic Contagion, Boomerang Pulse, Arunic Release and two others had different MP costs from the server (265 entries).
+
+### Checked
+- With all plugins, every one of the 99 race/class types (46,858 skills) matches the server in:
+  - speed;
+  - next-skill, rear-cancel and walk-out times;
+  - movement distances;
+  - MP cost;
+  - the attack-speed setting for every skill the server plays without attack speed.
+- Cooldowns differ for some skills, but the mod already waits for the server's real cooldown packet, so they can't cause ghosts.
+
 ## 1.0.4 (2026-12-06)
 
 ### Changed
