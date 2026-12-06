@@ -1,6 +1,6 @@
 {
     "files": {
-        "CHANGELOG.md": "95167e45647bb8b85a3816bd7075e2fcda84bba24938980e646a2eb6825a16bd",
+        "CHANGELOG.md": "912307d99c3cefa9795f042f55169bdb20d5e2edc2c98f7cea3b2fd6e32530d5",
         "config.json": {
             "overwrite": false,
             "hash": "580884fdb6b0f4976adb84f77b4e353f65686d45e66562193cba8a2a26ae3c14"
@@ -21,7 +21,7 @@
         "libs/classes/skills.js": "72a0664468efe909940460e55431735fde28412e3af470074e57d778c00d2b8c",
         "libs/classes/utils.js": "e23cdf7629ff0b11074000b48dd0fef7296acb6f691e31220a4a77f8f48473bb",
         "libs/custom_plugins/valkyrie_cooldowns.js": "76404998efdc6078230e94a596f1bd1c4a065906231a088859fd8d59bbb881e5",
-        "libs/custom_plugins/valkyrie_evasion.js": "0872f757454e1db433f2210d2677af0194c408834176186813f1415fa8f8fc3d",
+        "libs/custom_plugins/valkyrie_evasion.js": "5a284f68830ecd437c8a0d51544cfd7216fc484e1dafae77d5cb7904213b8575",
         "libs/custom_plugins/valkyrie_runeburst.js": "ea395e04c5adf1c70faac7a00847fe0f932ca333bcb9d7489c7d24b5d11c0f48",
         "libs/enums/classes.js": "fe756abe87be2aa27fc88f81adbe600c02ca146c5a65e04499a5ae2202ae4ce0",
         "libs/enums/hooks.js": "9635e5879b094e8672cba4f18c10f601ea2e050d5c98ed389b6e6db74e0f95e0",
@@ -41,7 +41,7 @@
         "libs/plugins/projectiles.js": "058cd49629b11deeb134d4a4fffaa9cf11114efde43c6fc9e608d76516bafc68",
         "libs/plugins/recall.js": "4755019f60ceeec891917c12a963f4db51402172ef841251347afec4ee662e88",
         "libs/plugins/smooth_block.js": "6a2032d0bc0bd3ee947d85b0afc82518b69fc45393fb68e775c5742eb9b5f97a",
-        "module.json": "9e9e74dd8f63c5122515720eb8c535e930841276fc022d9868b107cb0194e780",
+        "module.json": "8116cb38be210b6eae25b2a435dab92f875974cd16c7302f26cbba0d9445e844",
         "skills.json": {
             "overwrite": false,
             "hash": "dd68e41ecc4d3657600719903464a0d0e9382ae135b3dbbcc0529d581bf3c3ba"

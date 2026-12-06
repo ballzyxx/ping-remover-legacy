@@ -1,10 +1,5 @@
 # Ping-Remover Legacy — Changelog
 
-## 1.0.5 (2026-12-06)
-
-### Changed
-- **Valkyrie 2nd dodge near instant** — this server now lets the next skill (the 2nd dodge included) start 150 (raw) into either dodge, 100 ms at speed 1.5 (was 700, 467 ms). `libs/custom_plugins/valkyrie_evasion.js` uses the new value for both dodges, so a 2nd dodge pressed from 100 ms goes through. Before that point it is still refused, like the server does.
-
 ## 1.0.4 (2026-12-06)
 
 ### Changed
