@@ -1,5 +1,18 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.8 (2026-12-06)
+
+### Fixed
+- **Valkyrie Evasion (dodge) movement timing**: `valkyrie_evasion.js` set the dodge to speed 1.5 in 1.0.4 and moved its next-skill, cancel and end times to match. It missed the 4 animation pieces the mod sends to the game, which time the dodge's movement, so those were still at speed 1.2. They now match the server, for both dodges and both races:
+  - start: 138 → 110 ms;
+  - shot: 444 → 355 ms;
+  - end: 360 → 288 ms;
+  - return: 444 → 355 ms.
+  - Before, a dodge cancelled at the earliest point could end before the mod had finished moving you.
+
+### Checked
+- Valkyrie, both races, compared with the server's `UserSkillData` at the skill levels you can learn: speed, next-skill and cancel times, walk-out, cooldown, MP, combo steps, Ragnarok versions, the 2nd dodge and every redirect all match. The full audit of all 99 race/class types changed only in these 16 dodge entries.
+
 ## 1.0.7 (2026-12-06)
 
 ### Fixed

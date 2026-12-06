@@ -3,8 +3,9 @@
 // plugin loader from libs/custom_plugins. It only touches Valkyrie skill 14 (Evasion).
 //
 // 1. This server plays both dodges (14-0 and 14-1) at speed 1.5 (UserSkillData_Glaiver_*.xml:
-//    timeRate="1.500000"); the mod's data has 1.2. Every time value of the two dodges is scaled
-//    by 1.2 / 1.5 and the speed set to 1.5, so the mod plays the dodge as fast as the server.
+//    timeRate="1.500000"); the mod's data has 1.2. Every time value of the two dodges, including
+//    the 4 animation pieces it sends to the game, is scaled by 1.2 / 1.5 and the speed set to 1.5,
+//    so the mod plays the dodge as fast as the server.
 // 2. This server lets the next skill start at 700 (raw) into a dodge: 467 ms at speed 1.5.
 //    The mod's data says 450 raw (375 ms at 1.2), so it showed the 2nd dodge before the server
 //    would take it.
@@ -31,10 +32,17 @@ module.exports = function ValkyrieEvasionFix(mod, mods) {
     };
 
     // Same time values the Runeburst fix scales: cancel times, length, hit times, cooldown delay
-    // and non-fixed buff delays. Only data that still has the old speed, so a reload doesn't scale twice.
+    // and non-fixed buff delays, plus the animation pieces (animSeq durations, already divided by the
+    // speed in the mod's data). Only data that still has the old speed, so a reload doesn't scale twice.
     const setServerSpeed = data => {
         if (Math.abs((data.timeRate || 1) - MOD_RATE) > 0.001) return;
         if (data.cancels) for (const k of CANCEL_KEYS) data.cancels[k] = scale(data.cancels[k]);
+        if (Array.isArray(data.animSeq)) {
+            // new objects, so a piece shared with the other dodge's data isn't scaled twice
+            data.animSeq = data.animSeq.map(stage => (Array.isArray(stage)
+                ? stage.map(a => (a && typeof a === 'object' ? Object.assign({}, a, { duration: scale(a.duration) }) : a))
+                : stage));
+        }
         if (Array.isArray(data.animLength)) {
             data.animLength = data.animLength.map(x => (Array.isArray(x) ? [scale(x[0]), ...x.slice(1)] : scale(x)));
         } else {
