@@ -5,9 +5,8 @@
 // 1. This server plays both dodges (14-0 and 14-1) at speed 1.5 (UserSkillData_Glaiver_*.xml:
 //    timeRate="1.500000"); the mod's data has 1.2. Every time value of the two dodges is scaled
 //    by 1.2 / 1.5 and the speed set to 1.5, so the mod plays the dodge as fast as the server.
-// 2. This server lets the next skill start at 700 (raw) into a dodge: 467 ms at speed 1.5.
-//    The mod's data says 450 raw (375 ms at 1.2), so it showed the 2nd dodge before the server
-//    would take it.
+// 2. This server lets the next skill (2nd dodge included) start at 150 (raw) into either dodge:
+//    100 ms at speed 1.5. The mod's data says 450 raw (300 ms at 1.5).
 // 3. The mod lets the 2nd dodge through at any moment while the "second dodge" buff is up. Now a
 //    dodge pressed during a dodge waits for the same point as every other skill does.
 // 4. The 4 s dodge cooldown sits on the hidden base skill (14-99), not on the 1st dodge (14-0).
@@ -17,7 +16,7 @@ const VALKYRIE = 12;
 const EVASION = 14;
 const MOD_RATE = 1.2;           // speed in the mod's data
 const SERVER_RATE = 1.5;        // UserSkillData_Glaiver_*.xml: timeRate="1.500000" on 140100 and 140101
-const SERVER_CANCEL_TIME = 700; // UserSkillData_Glaiver_*.xml: <Pending startTime="700"/>, rearCancelStartTime="700"
+const SERVER_CANCEL_TIME = 150; // UserSkillData_Glaiver_*.xml: <Pending startTime="150"/>, rearCancelStartTime="150"
 const CANCEL_KEYS = ['front', 'move', 'rearStartTime', 'rearEndTime', 'pendingStartTime', 'pendingEndTime'];
 
 module.exports = function ValkyrieEvasionFix(mod, mods) {
