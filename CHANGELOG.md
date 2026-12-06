@@ -1,5 +1,22 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.4 (2026-12-06)
+
+### Changed
+- **Valkyrie Evasion (dodge) speed 1.5** — this server now plays both dodges (14-0 and 14-1) at speed 1.5 instead of 1.2, for Castanic and Elin. `libs/custom_plugins/valkyrie_evasion.js` scales every time value of the two dodges by 1.2 / 1.5 and sets their speed to 1.5:
+  - next skill or next dodge at 467 ms (was 583 ms);
+  - walk-out and animation end at 667 ms (was 833 ms).
+  - The other dodge rules from 1.0.1 stay: a dodge pressed during a dodge waits for that point, and the 1st dodge counts the 4 s cooldown of the base skill (14-99).
+
+### Fixed
+- **Valkyrie cooldowns** — new plain-JS plugin `libs/custom_plugins/valkyrie_cooldowns.js`. The skill data had longer cooldowns than this server for two skills, for Castanic and Elin:
+  - Titansbane: 380 s → 360 s;
+  - Godsfall: 262 s → 240 s.
+  - Only data that still has the old value is changed.
+
+### Checked
+- With the three Valkyrie plugins, every Castanic and Elin Valkyrie skill (907 entries each) matches the server's `UserSkillData` in speed, next-skill and cancel times, walk-out time and cooldown.
+
 ## 1.0.3 (2026-12-03)
 
 ### Changed
