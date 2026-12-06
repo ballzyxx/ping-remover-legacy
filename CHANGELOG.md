@@ -1,5 +1,16 @@
 # Ping-Remover Legacy — Changelog
 
+## 1.0.7 (2026-12-06)
+
+### Fixed
+- **Slayer matches the server**: new plain-JS plugin `libs/custom_plugins/slayer_server_sync.js`, for all races:
+  - **Unsheathe**: this server fires the full hit (28-01-03) at every charge stage. The mod showed the early-release hits (28-01-01 / 28-01-02) instead. Same timing, but not the skill the server used.
+  - **Chained Savage Strike** (27-01-30): Overhand Strike, Measured Slice and Eviscerate pressed during or right after it now use their fast chained version, like the server. Before, the mod played the slow version while the server played the fast one.
+  - **High Elf male**: the mod no longer chains Savage Strike into Whirlwind. That chain came from two broken links in the game data, pointing to a Whirlwind version that doesn't exist. The server file no longer has them, and no other race has this chain.
+
+### Checked
+- Slayer chains compared with the server's `UserSkillData` for all 11 races at the skill levels a Slayer can learn. Only Distant Blade → Knockdown Strike looks different in the data. In play it matches: the server's chain needs the 2-second buff that Distant Blade always gives.
+
 ## 1.0.6 (2026-12-06)
 
 (1.0.5 was published and then reverted, so it is skipped.)
